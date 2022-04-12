@@ -9,7 +9,7 @@
 
 # Inthta-feed
 * C: As a logged-in user, I can comment on posts.
-* R: As a logged-in user, I can view posts and profiles of users that are either public or followed.
+* R: As a logged-in user, I can view posts and profiles of users that are followed.
 * U: As a logged-in user, I can edit comments on posts that I made.
 * D: As a logged-in user, I can delete comments that I made on a post.
 
