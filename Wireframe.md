@@ -1,0 +1,1 @@
+This will be a clone of Instagram, therefore, the actual website is the desired appearance.
