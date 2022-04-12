@@ -9,3 +9,6 @@
 * R: Can view all comments belonging to the post that the current user is viewing.
 * U: Ability to edit any comments left by the logged-in user.
 * D: Option to delete any comment left by the logged-in user.
+
+# Follows
+* Can select to follow a user. When following a user, their posts will show in the current user Inthta-feed.
